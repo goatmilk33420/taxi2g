@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARC Raiders | Meta Builds</title>
+    <style>
+        :root {
+            --bg-color: #0b0d0f;
+            --card-bg: #161a1e;
+            --accent-cyan: #00f2ff; /* New Cyan Color */
+            --text-main: #e0fbfc;
+            --text-dim: #94a3b8;
+            --border-glow: rgba(0, 242, 255, 0.2);
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(circle at top right, #001f24, transparent);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 0;
+            border-bottom: 1px solid var(--accent-cyan);
+            margin-bottom: 40px;
+            box-shadow: 0 4px 20px -10px var(--accent-cyan);
+        }
+
+        h1 { margin: 0; font-size: 2.5rem; letter-spacing: 4px; text-shadow: 0 0 15px var(--border-glow); }
+        .subtitle { color: var(--accent-cyan); font-weight: bold; text-transform: uppercase; letter-spacing: 2px; }
+
+        .build-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .build-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            border: 1px solid #2d3748;
+            border-top: 4px solid var(--accent-cyan);
+            transition: all 0.3s ease;
+        }
+
+        .build-card:hover { 
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 15px var(--border-glow);
+            border-color: var(--accent-cyan);
+        }
+
+        .weapon-section { 
+            margin-bottom: 30px; 
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        /* Image Styling */
+        .weapon-img {
+            width: 100%;
+            height: auto; /* Changed from 180px to auto to prevent vertical cropping */
+            max-height: 250px; /* Limits size so it doesn't get too huge */
+            background: rgba(0, 0, 0, 0.4); 
+            border-radius: 8px;
+            margin-bottom: 15px;
+            object-fit: contain; /* Changed from cover to contain to show the whole gun */
+            border: 1px solid rgba(0, 242, 255, 0.1);
+            display: block;
+            box-shadow: inset 0 0 20px rgba(0, 242, 255, 0.05); /* Optional: subtle inner glow */
+        }
+
+        .weapon-name { 
+            font-size: 1.2rem;
+            font-weight: bold; 
+            color: var(--accent-cyan); 
+            display: block;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .attachments { 
+            color: #a0aec0; 
+            font-size: 0.9rem; 
+            list-style: none; 
+            padding-left: 0; 
+        }
+
+        .attachments li {
+            padding: 4px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.02);
+        }
+
+        .attachments li::before {
+            content: ">> ";
+            color: var(--accent-cyan);
+            font-weight: bold;
+        }
+
+        .placeholder-text {
+            color: #4a5568;
+            font-style: italic;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer { text-align: center; margin-top: 60px; color: var(--text-dim); font-size: 0.8rem; letter-spacing: 1px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="subtitle">Taxi2g</span>
+        <h1>ARC RAIDERS META</h1>
+    </header>
+
+    <div class="build-grid">
+        
+        <div class="build-card">
+            
+            <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/3/36/Bobcat-Level1.png" alt="Bobcat" class="weapon-img">
+                <span class="weapon-name">Bobcat - Medium Range</span>
+                <ul class="attachments">
+                    <li>Compensator III</li>
+                    <li>Angled Grip II</li>
+                    <li>Extended Light Mag III</li>
+                    <li>Padded Stock</li>
+                </ul>
+            </div>
+            
+                <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/3/36/Bobcat-Level1.png" alt="Bobcat" class="weapon-img">
+                <span class="weapon-name">Bobcat - Close Range</span>
+                <ul class="attachments">
+                    <li>Compensator III</li>
+                    <li>Horizontal Grip</li>
+                    <li>Extended Light Mag III</li>
+                    <li>Kinetic Converter</li>
+                </ul>
+            </div>
+            
+            <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/c/c9/Tempest-Level1.png" alt="Tempest" class="weapon-img">
+                <span class="weapon-name">Tempest - Faster ADS</span>
+                <ul class="attachments">
+                    <li>Compensator III</li>
+                    <li>Angled Grip II</li>
+                    <li>Extended Medium Mag III</li>
+                </ul>
+            </div>
+            
+                        <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/c/c9/Tempest-Level1.png" alt="Tempest" class="weapon-img">
+                <span class="weapon-name">Tempest - Less Recoil</span>
+                <ul class="attachments">
+                    <li>Compensator III</li>
+                    <li>Horizontal Grip</li>
+                    <li>Extended Medium Mag III</li>
+                </ul>
+            </div>
+            
+                <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/b/b5/Renegade-Level1.png" alt="Renegade" class="weapon-img">
+                <span class="weapon-name">Renegade - Long Range</span>
+                <ul class="attachments">
+                    <li>Compensator III</li>
+                    <li>Extended Medium Mag III</li>
+                    <li>Stable Stock III</li>
+                </ul>
+            </div>
+                        
+                <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/b/b5/Renegade-Level1.png" alt="Renegade" class="weapon-img">
+                <span class="weapon-name">Renegade - Close Range</span>
+                <ul class="attachments">
+                    <li>Compensator III</li>
+                    <li>Extended Medium Mag III</li>
+                    <li>Lightweight Stock</li>
+                </ul>
+            </div>
+            
+                <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/d/da/Vulcano-Level1.png" alt="Vulcano" class="weapon-img">
+                <span class="weapon-name">Vulcano - Stability</span>
+                <ul class="attachments">
+                    <li>Shotgun Choke III </li>
+                    <li>Angled Grip III </li>
+                    <li>Extended Shotgun Mag III </li>
+                    <li>Padded Stock </li>
+                </ul>
+            </div>
+            
+                            <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/d/da/Vulcano-Level1.png" alt="Vulcano" class="weapon-img">
+                <span class="weapon-name">Vulcano - Faster TTK</span>
+                <ul class="attachments">
+                    <li>Shotgun Choke III </li>
+                    <li>Horizontal Grip </li>
+                    <li>Extended Shotgun Mag III </li>
+                    <li>Kinetic Converter </li>
+                </ul>
+            </div>
+
+                <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/8/83/Canto-Level1.png" alt="Canto" class="weapon-img">
+                <span class="weapon-name">Canto</span>
+                <ul class="attachments">
+                    <li>TBD</li>
+                    <li>TBD</li>
+                    <li>TBD</li>
+                    <li>TBD</li>
+                </ul>
+            </div>
+            
+                <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/d/d4/Burletta-Level1.png" alt="Burletta" class="weapon-img">
+                <span class="weapon-name">Burletta</span>
+                <ul class="attachments">
+                    <li>Compensator III </li>
+                    <li>Extended Light Mag III </li>
+                </ul>
+            </div>
+            
+                <div class="weapon-section">
+                <img src="https://arcraiders.wiki/w/images/0/00/Anvil-Level1.png" alt="Anvil" class="weapon-img">
+                <span class="weapon-name">Anvil</span>
+                <ul class="attachments">
+                    <li>Compensator III </li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
